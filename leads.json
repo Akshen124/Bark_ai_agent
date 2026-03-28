@@ -1,0 +1,94 @@
+[
+  {
+    "title": "E-commerce Website Development",
+    "description": "Looking for a developer to build a Shopify store with payment gateway and modern UI design",
+    "budget": 3500,
+    "location": "UK"
+  },
+  {
+    "title": "Full Stack Web App for SaaS",
+    "description": "Need a scalable SaaS platform using React and Node.js with user authentication",
+    "budget": 5000,
+    "location": "USA"
+  },
+  {
+    "title": "Business Website Development",
+    "description": "Need a professional website for my consulting business with responsive design",
+    "budget": 2500,
+    "location": "Canada"
+  },
+  {
+    "title": "Mobile App Development",
+    "description": "Looking for a developer to create a cross-platform mobile app using Flutter",
+    "budget": 4000,
+    "location": "Australia"
+  },
+  {
+    "title": "Custom CRM System",
+    "description": "Need a custom CRM system for managing clients and sales pipeline",
+    "budget": 6000,
+    "location": "Germany"
+  },
+
+  {
+    "title": "Website Redesign",
+    "description": "Want to redesign my existing website with better UI and performance",
+    "budget": 1200,
+    "location": "India"
+  },
+  {
+    "title": "Landing Page Development",
+    "description": "Need a high-converting landing page for marketing campaign",
+    "budget": 800,
+    "location": "USA"
+  },
+  {
+    "title": "WordPress Website",
+    "description": "Looking for a WordPress developer to create a blog website",
+    "budget": 1000,
+    "location": "UK"
+  },
+  {
+    "title": "Portfolio Website",
+    "description": "Need a personal portfolio website with modern design",
+    "budget": 700,
+    "location": "India"
+  },
+  {
+    "title": "Basic Web Application",
+    "description": "Need a small web app for managing internal tasks",
+    "budget": 1500,
+    "location": "Canada"
+  },
+
+  {
+    "title": "Logo Design",
+    "description": "Need a simple logo for my startup",
+    "budget": 100,
+    "location": "India"
+  },
+  {
+    "title": "Business Card Design",
+    "description": "Looking for a designer to create business cards",
+    "budget": 80,
+    "location": "UK"
+  },
+  {
+    "title": "Flyer Design",
+    "description": "Need promotional flyer for my local business",
+    "budget": 120,
+    "location": "USA"
+  },
+  {
+    "title": "Social Media Posts Design",
+    "description": "Need Instagram post designs for my brand",
+    "budget": 150,
+    "location": "Australia"
+  },
+  {
+    "title": "Simple Data Entry Work",
+    "description": "Looking for someone to do basic data entry work",
+    "budget": 50,
+    "location": "India"
+  }
+]
